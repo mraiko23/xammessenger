@@ -1,0 +1,69 @@
+/* Clickable links in messages */
+.message-content {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.message-content a {
+  color: #007bff;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.message-content a:hover {
+  color: #0056b3;
+}
+
+/* Call notification styles */
+.call-notification {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 8px;
+  margin: 10px 0;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.call-notification:hover {
+  background: #ffecb5;
+}
+
+.call-notification-icon {
+  font-size: 20px;
+  margin-right: 10px;
+  color: #856404;
+}
+
+.call-notification-content {
+  flex: 1;
+}
+
+.call-notification-title {
+  font-weight: 500;
+  color: #856404;
+  margin-bottom: 2px;
+}
+
+.call-notification-text {
+  font-size: 0.9rem;
+  color: #856404;
+  opacity: 0.8;
+}
+
+.call-notification-btn {
+  background: #25d366;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-left: 10px;
+}
+
+.call-notification-btn:hover {
+  background: #128c7e;
+}
